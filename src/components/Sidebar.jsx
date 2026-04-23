@@ -1,27 +1,39 @@
 import React from 'react';
-import { FiHome, FiBox, FiTrendingUp, FiSettings, FiUser } from 'react-icons/fi';
+import { FiHome, FiBox, FiMapPin, FiSettings, FiUser } from 'react-icons/fi';
 
-const Sidebar = () => {
+const Sidebar = ({ currentTab, setCurrentTab }) => {
   return (
     <aside className="sidebar">
       <div className="logo">
         <FiBox size={28} />
-        EcoFarma
+        EcoFarma BI
       </div>
       
       <nav>
-        <a href="#" className="nav-item active">
+        <button 
+          className={`nav-item ${currentTab === 'resumen' ? 'active' : ''}`}
+          onClick={() => setCurrentTab('resumen')}
+          style={{ width: '100%', textAlign: 'left', border: 'none', background: currentTab === 'resumen' ? 'var(--primary)' : 'transparent', fontSize:'1rem' }}
+        >
           <FiHome size={20} />
-          <span>Dashboard</span>
-        </a>
-        <a href="#" className="nav-item">
-          <FiTrendingUp size={20} />
-          <span>Reportes</span>
-        </a>
-        <a href="#" className="nav-item">
-          <FiSettings size={20} />
-          <span>Configuración</span>
-        </a>
+          <span>Resumen Ejecutivo</span>
+        </button>
+        <button 
+          className={`nav-item ${currentTab === 'inventario' ? 'active' : ''}`}
+          onClick={() => setCurrentTab('inventario')}
+          style={{ width: '100%', textAlign: 'left', border: 'none', background: currentTab === 'inventario' ? 'var(--primary)' : 'transparent', fontSize:'1rem' }}
+        >
+          <FiBox size={20} />
+          <span>Análisis de Inventarios</span>
+        </button>
+        <button 
+          className={`nav-item ${currentTab === 'tiendas' ? 'active' : ''}`}
+          onClick={() => setCurrentTab('tiendas')}
+          style={{ width: '100%', textAlign: 'left', border: 'none', background: currentTab === 'tiendas' ? 'var(--primary)' : 'transparent', fontSize:'1rem' }}
+        >
+          <FiMapPin size={20} />
+          <span>Detalle por Tienda</span>
+        </button>
       </nav>
 
       <div className="user-profile">

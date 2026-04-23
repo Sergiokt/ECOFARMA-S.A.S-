@@ -1,0 +1,1150 @@
+{
+  "kpis": {
+    "totalIngresos": 1214326.78,
+    "margenPromedio": 30.0,
+    "totalQuiebres": 194344,
+    "tasaQuiebre": 92.44
+  },
+  "revenueHistory": [
+    {
+      "month": "Ene",
+      "2022": 14328.48,
+      "2023": 33123.6,
+      "2024": 69389.26,
+      "2025": 107962.38
+    },
+    {
+      "month": "Feb",
+      "2022": 11178.25,
+      "2023": 25970.6,
+      "2024": 55751.74,
+      "2025": 85201.72
+    },
+    {
+      "month": "Mar",
+      "2022": 12494.87,
+      "2023": 28842.8,
+      "2024": 59801.69,
+      "2025": 93368.01
+    },
+    {
+      "month": "Abr",
+      "2022": 15089.56,
+      "2023": 35084.29,
+      "2024": 72433.89,
+      "2025": 113033.24
+    },
+    {
+      "month": "May",
+      "2022": 15438.81,
+      "2023": 35945.64,
+      "2024": 75396.51,
+      "2025": 116788.96
+    },
+    {
+      "month": "Jun",
+      "2022": 11526.31,
+      "2023": 26450.21,
+      "2024": 55136.48,
+      "2025": 85862.6
+    },
+    {
+      "month": "Jul",
+      "2022": 11805.49,
+      "2023": 27404.65,
+      "2024": 56974.28,
+      "2025": 88715.79
+    },
+    {
+      "month": "Ago",
+      "2022": 12518.52,
+      "2023": 28958.3,
+      "2024": 60346.81,
+      "2025": 93609.98
+    },
+    {
+      "month": "Sep",
+      "2022": 12028.98,
+      "2023": 27781.62,
+      "2024": 57762.74,
+      "2025": 90909.94
+    },
+    {
+      "month": "Oct",
+      "2022": 15582.72,
+      "2023": 36345.78,
+      "2024": 74756.77,
+      "2025": 118035.84
+    },
+    {
+      "month": "Nov",
+      "2022": 14984.8,
+      "2023": 34445.12,
+      "2024": 73202.79,
+      "2025": 113010.48
+    },
+    {
+      "month": "Dic",
+      "2022": 14276.98,
+      "2023": 32921.29,
+      "2024": 69286.33,
+      "2025": 107827.83
+    }
+  ],
+  "salesByCategory": [
+    {
+      "name": "Bebés",
+      "value": 333982.43
+    },
+    {
+      "name": "Suplementos",
+      "value": 180743.82
+    },
+    {
+      "name": "Insumos Médicos",
+      "value": 119496.35
+    },
+    {
+      "name": "Vitaminas",
+      "value": 112668.37
+    },
+    {
+      "name": "Shampoos",
+      "value": 106423.29
+    },
+    {
+      "name": "Cuidado Personal",
+      "value": 79006.97
+    },
+    {
+      "name": "Cardiovasculares",
+      "value": 47829.94
+    },
+    {
+      "name": "Respiratorios",
+      "value": 46097.51
+    },
+    {
+      "name": "Aseo Personal",
+      "value": 39896.56
+    },
+    {
+      "name": "Antiinflamatorios",
+      "value": 31606.65
+    },
+    {
+      "name": "Antibióticos",
+      "value": 31300.25
+    },
+    {
+      "name": "Higiene Oral",
+      "value": 24884.75
+    },
+    {
+      "name": "Diabetes",
+      "value": 22315.32
+    },
+    {
+      "name": "Gastrointestinales",
+      "value": 15929.44
+    },
+    {
+      "name": "Analgésicos",
+      "value": 13259.66
+    },
+    {
+      "name": "Antihistamínicos",
+      "value": 8885.47
+    }
+  ],
+  "stores": [
+    {
+      "id": "T001",
+      "city": "Medellín",
+      "sales": 101601.48,
+      "stockouts": 16231
+    },
+    {
+      "id": "T002",
+      "city": "Medellín",
+      "sales": 101557.88,
+      "stockouts": 16198
+    },
+    {
+      "id": "T003",
+      "city": "Medellín",
+      "sales": 100717.55,
+      "stockouts": 16186
+    },
+    {
+      "id": "T004",
+      "city": "Bogotá",
+      "sales": 101493.18,
+      "stockouts": 16208
+    },
+    {
+      "id": "T005",
+      "city": "Bogotá",
+      "sales": 101115.28,
+      "stockouts": 16192
+    },
+    {
+      "id": "T006",
+      "city": "Cali",
+      "sales": 101431.1,
+      "stockouts": 16121
+    },
+    {
+      "id": "T007",
+      "city": "Cali",
+      "sales": 101439.66,
+      "stockouts": 16249
+    },
+    {
+      "id": "T008",
+      "city": "Medellín",
+      "sales": 101315.94,
+      "stockouts": 16234
+    },
+    {
+      "id": "T009",
+      "city": "Bogotá",
+      "sales": 100661.3,
+      "stockouts": 16213
+    },
+    {
+      "id": "T010",
+      "city": "Medellín",
+      "sales": 101570.99,
+      "stockouts": 16170
+    },
+    {
+      "id": "T011",
+      "city": "Cali",
+      "sales": 100819.1,
+      "stockouts": 16167
+    },
+    {
+      "id": "T012",
+      "city": "Bogotá",
+      "sales": 100603.32,
+      "stockouts": 16175
+    }
+  ],
+  "storeHistories": {
+    "T001": [
+      {
+        "month": "Jul",
+        "sales": 7478.65,
+        "stockouts": 1348
+      },
+      {
+        "month": "Ago",
+        "sales": 8096.27,
+        "stockouts": 1389
+      },
+      {
+        "month": "Sep",
+        "sales": 7591.41,
+        "stockouts": 1324
+      },
+      {
+        "month": "Oct",
+        "sales": 9667.69,
+        "stockouts": 1405
+      },
+      {
+        "month": "Nov",
+        "sales": 9418.31,
+        "stockouts": 1362
+      },
+      {
+        "month": "Dic",
+        "sales": 8974.11,
+        "stockouts": 1400
+      }
+    ],
+    "T002": [
+      {
+        "month": "Jul",
+        "sales": 7449.87,
+        "stockouts": 1363
+      },
+      {
+        "month": "Ago",
+        "sales": 7600.41,
+        "stockouts": 1361
+      },
+      {
+        "month": "Sep",
+        "sales": 7734.48,
+        "stockouts": 1325
+      },
+      {
+        "month": "Oct",
+        "sales": 9868.26,
+        "stockouts": 1408
+      },
+      {
+        "month": "Nov",
+        "sales": 9742.09,
+        "stockouts": 1345
+      },
+      {
+        "month": "Dic",
+        "sales": 9110.23,
+        "stockouts": 1391
+      }
+    ],
+    "T003": [
+      {
+        "month": "Jul",
+        "sales": 7233.3,
+        "stockouts": 1369
+      },
+      {
+        "month": "Ago",
+        "sales": 7790.2,
+        "stockouts": 1367
+      },
+      {
+        "month": "Sep",
+        "sales": 7600.7,
+        "stockouts": 1315
+      },
+      {
+        "month": "Oct",
+        "sales": 9691.06,
+        "stockouts": 1407
+      },
+      {
+        "month": "Nov",
+        "sales": 9039.51,
+        "stockouts": 1355
+      },
+      {
+        "month": "Dic",
+        "sales": 9172.42,
+        "stockouts": 1395
+      }
+    ],
+    "T004": [
+      {
+        "month": "Jul",
+        "sales": 7259.19,
+        "stockouts": 1369
+      },
+      {
+        "month": "Ago",
+        "sales": 7943.9,
+        "stockouts": 1363
+      },
+      {
+        "month": "Sep",
+        "sales": 7549.74,
+        "stockouts": 1324
+      },
+      {
+        "month": "Oct",
+        "sales": 9819.41,
+        "stockouts": 1393
+      },
+      {
+        "month": "Nov",
+        "sales": 9643.3,
+        "stockouts": 1344
+      },
+      {
+        "month": "Dic",
+        "sales": 8723.13,
+        "stockouts": 1395
+      }
+    ],
+    "T005": [
+      {
+        "month": "Jul",
+        "sales": 7196.75,
+        "stockouts": 1352
+      },
+      {
+        "month": "Ago",
+        "sales": 7859.42,
+        "stockouts": 1358
+      },
+      {
+        "month": "Sep",
+        "sales": 7541.35,
+        "stockouts": 1323
+      },
+      {
+        "month": "Oct",
+        "sales": 9576.92,
+        "stockouts": 1403
+      },
+      {
+        "month": "Nov",
+        "sales": 9400.11,
+        "stockouts": 1355
+      },
+      {
+        "month": "Dic",
+        "sales": 9050.31,
+        "stockouts": 1408
+      }
+    ],
+    "T006": [
+      {
+        "month": "Jul",
+        "sales": 7337.04,
+        "stockouts": 1351
+      },
+      {
+        "month": "Ago",
+        "sales": 7718.91,
+        "stockouts": 1357
+      },
+      {
+        "month": "Sep",
+        "sales": 7683.38,
+        "stockouts": 1305
+      },
+      {
+        "month": "Oct",
+        "sales": 10040.51,
+        "stockouts": 1398
+      },
+      {
+        "month": "Nov",
+        "sales": 9546.15,
+        "stockouts": 1351
+      },
+      {
+        "month": "Dic",
+        "sales": 8868.18,
+        "stockouts": 1396
+      }
+    ],
+    "T007": [
+      {
+        "month": "Jul",
+        "sales": 7641.68,
+        "stockouts": 1355
+      },
+      {
+        "month": "Ago",
+        "sales": 7706.24,
+        "stockouts": 1380
+      },
+      {
+        "month": "Sep",
+        "sales": 7570.3,
+        "stockouts": 1335
+      },
+      {
+        "month": "Oct",
+        "sales": 9878.88,
+        "stockouts": 1408
+      },
+      {
+        "month": "Nov",
+        "sales": 9392.13,
+        "stockouts": 1361
+      },
+      {
+        "month": "Dic",
+        "sales": 9071.84,
+        "stockouts": 1381
+      }
+    ],
+    "T008": [
+      {
+        "month": "Jul",
+        "sales": 7398.86,
+        "stockouts": 1369
+      },
+      {
+        "month": "Ago",
+        "sales": 7957.84,
+        "stockouts": 1400
+      },
+      {
+        "month": "Sep",
+        "sales": 7387.24,
+        "stockouts": 1308
+      },
+      {
+        "month": "Oct",
+        "sales": 9956.24,
+        "stockouts": 1400
+      },
+      {
+        "month": "Nov",
+        "sales": 9469.0,
+        "stockouts": 1350
+      },
+      {
+        "month": "Dic",
+        "sales": 9392.99,
+        "stockouts": 1397
+      }
+    ],
+    "T009": [
+      {
+        "month": "Jul",
+        "sales": 7398.45,
+        "stockouts": 1388
+      },
+      {
+        "month": "Ago",
+        "sales": 7702.75,
+        "stockouts": 1362
+      },
+      {
+        "month": "Sep",
+        "sales": 7650.03,
+        "stockouts": 1312
+      },
+      {
+        "month": "Oct",
+        "sales": 9757.68,
+        "stockouts": 1413
+      },
+      {
+        "month": "Nov",
+        "sales": 9272.6,
+        "stockouts": 1352
+      },
+      {
+        "month": "Dic",
+        "sales": 8550.07,
+        "stockouts": 1388
+      }
+    ],
+    "T010": [
+      {
+        "month": "Jul",
+        "sales": 7482.47,
+        "stockouts": 1365
+      },
+      {
+        "month": "Ago",
+        "sales": 7750.4,
+        "stockouts": 1345
+      },
+      {
+        "month": "Sep",
+        "sales": 7679.14,
+        "stockouts": 1315
+      },
+      {
+        "month": "Oct",
+        "sales": 10127.02,
+        "stockouts": 1404
+      },
+      {
+        "month": "Nov",
+        "sales": 9356.0,
+        "stockouts": 1370
+      },
+      {
+        "month": "Dic",
+        "sales": 9185.0,
+        "stockouts": 1409
+      }
+    ],
+    "T011": [
+      {
+        "month": "Jul",
+        "sales": 7304.53,
+        "stockouts": 1359
+      },
+      {
+        "month": "Ago",
+        "sales": 7854.49,
+        "stockouts": 1359
+      },
+      {
+        "month": "Sep",
+        "sales": 7564.79,
+        "stockouts": 1336
+      },
+      {
+        "month": "Oct",
+        "sales": 9887.92,
+        "stockouts": 1394
+      },
+      {
+        "month": "Nov",
+        "sales": 9458.21,
+        "stockouts": 1368
+      },
+      {
+        "month": "Dic",
+        "sales": 8765.5,
+        "stockouts": 1383
+      }
+    ],
+    "T012": [
+      {
+        "month": "Jul",
+        "sales": 7535.01,
+        "stockouts": 1357
+      },
+      {
+        "month": "Ago",
+        "sales": 7629.16,
+        "stockouts": 1385
+      },
+      {
+        "month": "Sep",
+        "sales": 7357.38,
+        "stockouts": 1313
+      },
+      {
+        "month": "Oct",
+        "sales": 9764.23,
+        "stockouts": 1406
+      },
+      {
+        "month": "Nov",
+        "sales": 9273.06,
+        "stockouts": 1348
+      },
+      {
+        "month": "Dic",
+        "sales": 8964.06,
+        "stockouts": 1393
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": "P001",
+      "name": "Acetaminofén 500mg (10 tabs)",
+      "category": "Analgésicos",
+      "price": 5200.0,
+      "currentStock": 0,
+      "avgStock": 10,
+      "stockouts": 4147,
+      "avgDailySales": 582.2,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P002",
+      "name": "Ibuprofeno 400mg (10 tabs)",
+      "category": "Antiinflamatorios",
+      "price": 8500.0,
+      "currentStock": 0,
+      "avgStock": 9,
+      "stockouts": 4144,
+      "avgDailySales": 581.5,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P003",
+      "name": "Amoxicilina 500mg (10 caps)",
+      "category": "Antibióticos",
+      "price": 12400.0,
+      "currentStock": 0,
+      "avgStock": 9,
+      "stockouts": 4153,
+      "avgDailySales": 576.3,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P004",
+      "name": "Loratadina 10mg (10 tabs)",
+      "category": "Antihistamínicos",
+      "price": 8900.0,
+      "currentStock": 0,
+      "avgStock": 8,
+      "stockouts": 4043,
+      "avgDailySales": 227.9,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P005",
+      "name": "Omeprazol 20mg (14 caps)",
+      "category": "Gastrointestinales",
+      "price": 15600.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4061,
+      "avgDailySales": 233.1,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P006",
+      "name": "Losartán 50mg (30 tabs)",
+      "category": "Cardiovasculares",
+      "price": 28700.0,
+      "currentStock": 0,
+      "avgStock": 8,
+      "stockouts": 4050,
+      "avgDailySales": 229.0,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P007",
+      "name": "Metformina 850mg (30 tabs)",
+      "category": "Diabetes",
+      "price": 22100.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4082,
+      "avgDailySales": 230.5,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P008",
+      "name": "Salbutamol Inhalador",
+      "category": "Respiratorios",
+      "price": 45300.0,
+      "currentStock": 0,
+      "avgStock": 6,
+      "stockouts": 4077,
+      "avgDailySales": 232.3,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P009",
+      "name": "Enalapril 20mg (30 tabs)",
+      "category": "Cardiovasculares",
+      "price": 18900.0,
+      "currentStock": 0,
+      "avgStock": 8,
+      "stockouts": 4047,
+      "avgDailySales": 230.1,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P010",
+      "name": "Diclofenaco 75mg (10 tabs)",
+      "category": "Antiinflamatorios",
+      "price": 9800.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4075,
+      "avgDailySales": 232.0,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P011",
+      "name": "Vitamina C 1000mg (30 tabs)",
+      "category": "Vitaminas",
+      "price": 18700.0,
+      "currentStock": 0,
+      "avgStock": 0,
+      "stockouts": 4352,
+      "avgDailySales": 577.7,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P012",
+      "name": "Complejo B (30 tabs)",
+      "category": "Vitaminas",
+      "price": 24500.0,
+      "currentStock": 0,
+      "avgStock": 6,
+      "stockouts": 4088,
+      "avgDailySales": 232.8,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P013",
+      "name": "Magnesio + Vit D3 (60 tabs)",
+      "category": "Vitaminas",
+      "price": 39800.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4095,
+      "avgDailySales": 231.6,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P014",
+      "name": "Colágeno Hidrolizado (300g)",
+      "category": "Suplementos",
+      "price": 56700.0,
+      "currentStock": 0,
+      "avgStock": 8,
+      "stockouts": 4053,
+      "avgDailySales": 230.8,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P015",
+      "name": "Proteína Whey (450g)",
+      "category": "Suplementos",
+      "price": 78900.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4060,
+      "avgDailySales": 233.0,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P016",
+      "name": "Omega 3 (60 caps)",
+      "category": "Suplementos",
+      "price": 42300.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4067,
+      "avgDailySales": 231.6,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P017",
+      "name": "Shampoo Anticaspa (400ml)",
+      "category": "Shampoos",
+      "price": 18900.0,
+      "currentStock": 0,
+      "avgStock": 3,
+      "stockouts": 4193,
+      "avgDailySales": 295.2,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P018",
+      "name": "Shampoo Fortalecedor (400ml)",
+      "category": "Shampoos",
+      "price": 22300.0,
+      "currentStock": 0,
+      "avgStock": 4,
+      "stockouts": 4193,
+      "avgDailySales": 296.3,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P019",
+      "name": "Acondicionador Reparador (400ml)",
+      "category": "Shampoos",
+      "price": 19900.0,
+      "currentStock": 0,
+      "avgStock": 4,
+      "stockouts": 4188,
+      "avgDailySales": 298.3,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P020",
+      "name": "Crema Dental (90ml)",
+      "category": "Higiene Oral",
+      "price": 8900.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4070,
+      "avgDailySales": 230.8,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P021",
+      "name": "Enjuague Bucal (500ml)",
+      "category": "Higiene Oral",
+      "price": 15600.0,
+      "currentStock": 0,
+      "avgStock": 6,
+      "stockouts": 4085,
+      "avgDailySales": 232.5,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P022",
+      "name": "Desodorante Antitranspirante (100ml)",
+      "category": "Cuidado Personal",
+      "price": 12300.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4067,
+      "avgDailySales": 232.7,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P023",
+      "name": "Crema Hidratante (200ml)",
+      "category": "Cuidado Personal",
+      "price": 26700.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4066,
+      "avgDailySales": 229.6,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P024",
+      "name": "Protector Solar FPS 50 (120ml)",
+      "category": "Cuidado Personal",
+      "price": 38900.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4063,
+      "avgDailySales": 232.5,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P025",
+      "name": "Jabón Antibacterial (4 unid)",
+      "category": "Aseo Personal",
+      "price": 8900.0,
+      "currentStock": 0,
+      "avgStock": 6,
+      "stockouts": 4076,
+      "avgDailySales": 232.6,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P026",
+      "name": "Gel Antibacterial (250ml)",
+      "category": "Aseo Personal",
+      "price": 6700.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4071,
+      "avgDailySales": 230.7,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P027",
+      "name": "Pañuelos Desechables (40 unid)",
+      "category": "Aseo Personal",
+      "price": 4500.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4062,
+      "avgDailySales": 230.1,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P028",
+      "name": "Jabón Líquido para Manos (500ml)",
+      "category": "Aseo Personal",
+      "price": 12300.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4072,
+      "avgDailySales": 233.8,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P029",
+      "name": "Jeringa 3ml (10 unid)",
+      "category": "Insumos Médicos",
+      "price": 5600.0,
+      "currentStock": 0,
+      "avgStock": 4,
+      "stockouts": 4184,
+      "avgDailySales": 296.8,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P030",
+      "name": "Jeringa 5ml (10 unid)",
+      "category": "Insumos Médicos",
+      "price": 6700.0,
+      "currentStock": 0,
+      "avgStock": 4,
+      "stockouts": 4174,
+      "avgDailySales": 295.0,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P031",
+      "name": "Agujas 21G (10 unid)",
+      "category": "Insumos Médicos",
+      "price": 4500.0,
+      "currentStock": 0,
+      "avgStock": 4,
+      "stockouts": 4187,
+      "avgDailySales": 297.8,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P032",
+      "name": "Gasas Estériles (10 unid)",
+      "category": "Insumos Médicos",
+      "price": 3400.0,
+      "currentStock": 0,
+      "avgStock": 4,
+      "stockouts": 4190,
+      "avgDailySales": 300.3,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P033",
+      "name": "Venda Elástica (1 unid)",
+      "category": "Insumos Médicos",
+      "price": 8900.0,
+      "currentStock": 0,
+      "avgStock": 4,
+      "stockouts": 4197,
+      "avgDailySales": 298.3,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P034",
+      "name": "Esparadrapo (1 rollo)",
+      "category": "Insumos Médicos",
+      "price": 5600.0,
+      "currentStock": 0,
+      "avgStock": 3,
+      "stockouts": 4210,
+      "avgDailySales": 300.8,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P035",
+      "name": "Alcohol Antiséptico (500ml)",
+      "category": "Insumos Médicos",
+      "price": 8900.0,
+      "currentStock": 0,
+      "avgStock": 4,
+      "stockouts": 4167,
+      "avgDailySales": 294.4,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P036",
+      "name": "Guantes Quirúrgicos (10 pares)",
+      "category": "Insumos Médicos",
+      "price": 12500.0,
+      "currentStock": 0,
+      "avgStock": 4,
+      "stockouts": 4200,
+      "avgDailySales": 297.2,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P037",
+      "name": "Pañales Talla M (28 unid)",
+      "category": "Bebés",
+      "price": 28900.0,
+      "currentStock": 0,
+      "avgStock": 0,
+      "stockouts": 4352,
+      "avgDailySales": 584.6,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P038",
+      "name": "Pañales Talla L (26 unid)",
+      "category": "Bebés",
+      "price": 28900.0,
+      "currentStock": 0,
+      "avgStock": 0,
+      "stockouts": 4341,
+      "avgDailySales": 581.7,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P039",
+      "name": "Toallas Húmedas (48 unid)",
+      "category": "Bebés",
+      "price": 8900.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4068,
+      "avgDailySales": 228.9,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P040",
+      "name": "Crema para Pañalitis (100g)",
+      "category": "Bebés",
+      "price": 16700.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4081,
+      "avgDailySales": 232.9,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P041",
+      "name": "Leche Fórmula Etapa 1 (800g)",
+      "category": "Bebés",
+      "price": 78900.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4069,
+      "avgDailySales": 230.7,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P042",
+      "name": "Leche Fórmula Etapa 2 (800g)",
+      "category": "Bebés",
+      "price": 78900.0,
+      "currentStock": 0,
+      "avgStock": 7,
+      "stockouts": 4056,
+      "avgDailySales": 233.4,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P043",
+      "name": "Shampoo Volumen (400ml)",
+      "category": "Shampoos",
+      "price": 24500.0,
+      "currentStock": 0,
+      "avgStock": 25,
+      "stockouts": 3498,
+      "avgDailySales": 108.0,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P044",
+      "name": "Jabón Líquido Avena (500ml)",
+      "category": "Aseo Personal",
+      "price": 14500.0,
+      "currentStock": 0,
+      "avgStock": 24,
+      "stockouts": 3520,
+      "avgDailySales": 109.1,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P045",
+      "name": "Termómetro Digital",
+      "category": "Insumos Médicos",
+      "price": 32500.0,
+      "currentStock": 0,
+      "avgStock": 25,
+      "stockouts": 3488,
+      "avgDailySales": 108.4,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P046",
+      "name": "Shampoo Anticaída (400ml)",
+      "category": "Shampoos",
+      "price": 32400.0,
+      "currentStock": 0,
+      "avgStock": 23,
+      "stockouts": 3528,
+      "avgDailySales": 109.0,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P047",
+      "name": "Tira de Medición Glucosa (50 unid)",
+      "category": "Insumos Médicos",
+      "price": 45600.0,
+      "currentStock": 0,
+      "avgStock": 23,
+      "stockouts": 3528,
+      "avgDailySales": 110.3,
+      "leadTimeDays": 5
+    },
+    {
+      "id": "P048",
+      "name": "Mascarilla Quirúrgica (50 unid)",
+      "category": "Insumos Médicos",
+      "price": 18900.0,
+      "currentStock": 0,
+      "avgStock": 24,
+      "stockouts": 3506,
+      "avgDailySales": 108.9,
+      "leadTimeDays": 5
+    }
+  ]
+}
