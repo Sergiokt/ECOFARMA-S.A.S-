@@ -5,6 +5,8 @@ Este repositorio contiene el prototipo funcional (MVP) desarrollado para el Dipl
 ## 🎯 Objetivo del Proyecto
 Solucionar los problemas críticos de abastecimiento (exceso de stock y agotamiento de productos) en las sucursales de EcoFarma, mediante un sistema centralizado e inteligente. El aplicativo sustituye los procesos manuales por una consolidación analítica en tiempo real.
 
+🔗 **[VER DEMO EN VIVO AQUÍ](https://Sergiokt.github.io/ECOFARMA-S.A.S-/)**
+
 ## 🚀 Características Principales (Prototipo To-Be)
 - **Cálculo Matemático de Inventario:** Utiliza la regla de negocio para calcular dinámicamente el **Punto Mínimo** de reorden: `(Promedio de ventas diarias * Lead Time) + 10% Stock de Seguridad`.
 - **Dashboard para Jefes de Tienda:** Interfaz que prioriza automáticamente los productos con alerta crítica ("Agotado" o "Reorden Urgente").
