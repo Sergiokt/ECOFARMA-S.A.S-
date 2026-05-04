@@ -1,16 +1,33 @@
-# React + Vite
+# ECOFARMA S.A.S - Sistema de Gestión de Inventario y Analítica
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este repositorio contiene el prototipo funcional (MVP) desarrollado para el Diplomado, basado en la guía "Arquitectura de la Solución Taller 7" y los requerimientos del caso de estudio "EcoFarma S.A.S.".
 
-Currently, two official plugins are available:
+## 🎯 Objetivo del Proyecto
+Solucionar los problemas críticos de abastecimiento (exceso de stock y agotamiento de productos) en las sucursales de EcoFarma, mediante un sistema centralizado e inteligente. El aplicativo sustituye los procesos manuales por una consolidación analítica en tiempo real.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Características Principales (Prototipo To-Be)
+- **Cálculo Matemático de Inventario:** Utiliza la regla de negocio para calcular dinámicamente el **Punto Mínimo** de reorden: `(Promedio de ventas diarias * Lead Time) + 10% Stock de Seguridad`.
+- **Dashboard para Jefes de Tienda:** Interfaz que prioriza automáticamente los productos con alerta crítica ("Agotado" o "Reorden Urgente").
+- **Simulación en Vivo (Live Demo):** El inventario decae aleatoriamente de manera automática (simulando compras físicas) y actualiza la tabla sin recargar la página.
+- **Visualización de KPIs:** Indicadores clave de rendimiento (Nivel de Servicio, Valor de Mermas Estimadas) en tarjetas dinámicas.
 
-## React Compiler
+## 🛠️ Stack Tecnológico
+- Frontend: **React.js + Vite**
+- Estilos: **Vanilla CSS** (Diseño Premium, variables y efectos Glassmorphism)
+- Arquitectura: **Web Orientada a Analítica de Datos (SPA)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🏃‍♂️ Cómo probar el proyecto localmente
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clona este repositorio:
+   ```bash
+   git clone https://github.com/Sergiokt/ECOFARMA-S.A.S-.git
+   ```
+2. Instala las dependencias:
+   ```bash
+   npm install
+   ```
+3. Ejecuta el servidor local:
+   ```bash
+   npm run dev
+   ```
+4. Abre `http://localhost:5173` en tu navegador.
